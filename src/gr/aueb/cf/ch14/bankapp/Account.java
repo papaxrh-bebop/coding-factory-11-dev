@@ -105,7 +105,7 @@ public class Account {
      * @throws  InsufficientBalanceException if there are insufficient funds.
      */
 
-    public void withdraw(double amount, String taxNumber) throws NegativeAmountException, TaxNumberNotValidException, InsufficientBalanceException {
+    public void withdraw(double amount, String taxNumber) {
         try {
             if (amount <= 0) {
                 throw new NegativeAmountException("The amount must be positive.");
